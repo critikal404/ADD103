@@ -1,0 +1,52 @@
+:root {
+        --bg-color: #000;
+        --main: #07e43e;
+        --links: #ffffff;
+        --accent: #1f2937;
+}
+
+body {
+        background-image: url('../images/bg.webp') ;
+        background-repeat: repeat;
+        background-position: top;
+}
+
+h1 {
+        font-family: "Silkscreen";
+        text-align: center;
+}
+
+p {
+        text-align: justify;
+        
+}
+
+li a:link, a:visited {
+        font-family: "Silkscreen";
+        color: var(--links);
+        text-decoration: none;
+}
+
+.container {
+        border-radius: 15px;
+        background-color: var(--bg-color);
+}
+
+.silkscreen-regular {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+main {
+        text-align: center;
+}
+
+aside {
+        text-align: center;
+}
+
+footer, footer a {
+        text-align: center;
+        font-size: small;
+}
