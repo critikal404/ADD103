@@ -1,29 +1,35 @@
+/* default dark mode */
 :root {
         --bg-color: #000;
         --main: #07e43e;
         --links: #ffffff;
-        --accent: #1f2937;
+        --bglight: #fff;
+        --mainlight: #fff;
+
 }
 
 body {
         background-image: url('../images/bg.webp') ;
+        background-color: var(--bg-color);
         background-repeat: repeat;
         background-position: top;
+        color: var(--main)
 }
 
-h1 {
+h1, h2, h3 {
         font-family: "Silkscreen";
         text-align: center;
+        color: #fff;
 }
 
 p {
         text-align: justify;
-        
+        color: #fff;
 }
 
-li a:link, a:visited {
+ul, li a:link, a:visited, a:hover, a:active {
         font-family: "Silkscreen";
-        color: var(--links);
+        color: #fff;
         text-decoration: none;
 }
 
@@ -32,10 +38,27 @@ li a:link, a:visited {
         background-color: var(--bg-color);
 }
 
+.site-banner {
+        background-color: var(--bg-color);
+        background-image: url(../images/marimtgbanner.png);
+        color: var(--bg-color);
+        background-position: center;
+        background-size: cover;
+        width: 100%;
+        height: 400px;
+        color: #fff;
+}
+/* fonts from google */
+.new-rocker-regular {
+        font-family: "New Rocker", system-ui;
+        font-weight: 400;
+        font-style: normal;
+}
+
 .silkscreen-regular {
-  font-family: "Silkscreen", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+        font-family: "Silkscreen", sans-serif;
+        font-weight: 400;
+        font-style: normal;
 }
 
 main {
@@ -49,4 +72,43 @@ aside {
 footer, footer a {
         text-align: center;
         font-size: small;
+}
+
+/* light mode */
+body.light-mode {
+        background-color: var(--bglight);
+        background-image: unset;
+}
+
+body.light-mode .site-banner {
+        background-color: var(--bglight);
+        background-image: url('../images/marismtgbanner_lm.png');
+        background-position: center;
+        background-repeat: no-repeat;
+
+}
+
+body.light-mode .container {
+        background-color: var(--mainlight);
+        color: #000;
+}
+
+body.light-mode ul, 
+body.light-mode li, 
+body.light-mode a:link, 
+body.light-mode a:visited {
+        color: var(--main);
+}
+
+body.light-mode h1,
+body.light-mode h2, 
+body.light-mode h3 {
+        font-family: "Silkscreen";
+        text-align: center;
+        color: #000;
+}
+
+body.light-mode p {
+        text-align: justify;
+        color: #000;
 }
