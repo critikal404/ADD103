@@ -19,20 +19,33 @@ body {
 h1, h2, h3 {
         font-family: "Silkscreen";
         text-align: center;
-        color: #fff;
+        color: var(--links);
+}
+
+h4, h5 {
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        text-align: center;
+        color: var(--main);
 }
 
 p {
-        text-align: justify;
-        color: #fff;
+        color: var(--links);
+        padding: 25px;
 }
-
+ol {
+        list-style-type: none;
+}
 ul, li a:link, a:visited, a:hover, a:active {
         font-family: "Silkscreen";
-        color: #fff;
+        color: var(--links);
         text-decoration: none;
 }
 
+a:link, a:visited, a:hover, a:active {
+        font-family: "Silkscreen";
+        color: var(--links);
+        text-decoration: none;
+}
 .container {
         border-radius: 15px;
         background-color: var(--bg-color);
@@ -46,8 +59,9 @@ ul, li a:link, a:visited, a:hover, a:active {
         background-size: cover;
         width: 100%;
         height: 400px;
-        color: #fff;
 }
+
+
 /* fonts from google */
 .new-rocker-regular {
         font-family: "New Rocker", system-ui;
@@ -61,17 +75,30 @@ ul, li a:link, a:visited, a:hover, a:active {
         font-style: normal;
 }
 
-main {
-        text-align: center;
-}
-
-aside {
+main, aside {
         text-align: center;
 }
 
 footer, footer a {
         text-align: center;
         font-size: small;
+}
+
+.display-card {
+        background-color: yellowgreen;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        border-radius: 8px;
+        text-transform: uppercase;
+        display: flex;
+        flex-wrap: wrap;
+}
+
+audio {
+        display: block;
+        width: 100%;
+        height: 100%;
 }
 
 /* light mode */
