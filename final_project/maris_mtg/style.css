@@ -32,9 +32,11 @@ p {
         color: var(--links);
         padding: 25px;
 }
+
 ol {
         list-style-type: none;
 }
+
 ul, li a:link, a:visited, a:hover, a:active {
         font-family: "Silkscreen";
         color: var(--links);
@@ -95,6 +97,7 @@ footer, footer a {
         flex-wrap: wrap;
 }
 
+
 audio {
         display: block;
         width: 100%;
@@ -139,3 +142,4 @@ body.light-mode p {
         text-align: justify;
         color: #000;
 }
+
